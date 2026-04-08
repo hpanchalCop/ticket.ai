@@ -1,0 +1,11 @@
+{
+  "condition_name": "High CPU Usage",
+  "policy_name":    "Production Infrastructure Alerts",
+  "severity":       "CRITICAL",
+  "details":        "CPU utilisation exceeded 90% for more than 5 consecutive minutes on host prod-web-01.",
+  "timestamp":      1700000000000,
+  "alert_id":       "nral-alert-abc123",
+  "event_type":     "CLOSE",
+  "incident_url":   "https://alerts.newrelic.com/accounts/123456/incidents/789",
+  "account_id":     "123456"
+}
